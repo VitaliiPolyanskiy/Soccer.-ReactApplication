@@ -1,0 +1,17 @@
+:root {
+  --primary-color: #007bff;
+  --danger-color: #dc3545;
+  --secondary-color: #6c757d;
+  --bg-color: #f8f9fa;
+  --surface-color: #ffffff;
+  --header-bg: #343a40;
+  --border-color: #dee2e6;
+}
+
+body {
+  font-family: system-ui, -apple-system, sans-serif;
+  margin: 0;
+  padding: 0;
+  background-color: var(--bg-color);
+  color: #212529;
+}
